@@ -30,9 +30,9 @@ Run the project in dev mode
 
 The app is currently deployed on Mosip cluster and the following instructions assumes that it is still the case
 
-## CREATE GITHUB WORKFLOWS
+### Create Github Workflow
 
-### 1. In the project root folder 
+#### 1. In the project root folder 
 
 Create the folder
 
@@ -78,7 +78,7 @@ jobs:
 
 ***Note: You should create a repository first toget the IMAGE_NAME. Ex: 0780000000/test. Here test is the image name***
 
-### 2. Add secretes on github 
+#### 2. Add secretes on github 
 
 - Go to the project repository on github
 
@@ -91,7 +91,7 @@ jobs:
 
 ***These will be used by the workflow to create an action on github which will at the end push the app to Hockerhub.***
 
-### 3. Back to the project root folder to create a ***Dockerfile*** for deplyment
+#### 3. Back to the project root folder to create a ***Dockerfile*** for deplyment
 
 > cd ./ 
 
