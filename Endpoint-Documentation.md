@@ -52,7 +52,7 @@ Fetches the three layers of the RRI framework.
 **Request Example:**
 
 ```bash
-curl -X GET https://rri-bacend.mosipcmuafrica.me/api/layer 
+curl -X GET https://rri-backend.mosipcmuafrica.me/api/layer 
 ```
 
 **Response Example:**
