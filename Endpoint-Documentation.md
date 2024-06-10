@@ -311,7 +311,7 @@ curl -X POST https://rri-backend.mosipcmuafrica.me/api/project \
 }
 ```
 
-### 4. Endpoint: Create a project
+### 4. Endpoint: Submit responses
 ----
 **URL:** `/api/submit`
 
@@ -421,5 +421,144 @@ curl -X POST https://rri-backend.mosipcmuafrica.me/api/submit \
 }
 ```
 
+### 5. Endpoint: Get projects
+----
+**URL:** `/api/projects`
 
-  
+**Method:** `POST`
+
+**Description:**  
+An endpoint to get a the projects evaluation results.
+
+---
+
+**Request:**
+
+**Headers:**
+| Key           | Value          | Description                            |
+|---------------|----------------|----------------------------------------|
+| Authorization | `token` | (Required) Token for auth                     |
+
+**Response:**
+
+**Response Codes:**
+| Code | Description                    |
+|------|--------------------------------|
+| 200  | OK - Request succeeded         |
+| 401  | Unauthorized - Auth required   |
+| 404  | Not Found - Resource not found |
+| 500  | Internal Server Error          |
+
+**Response Body: (200)**
+```json
+{
+    "data": [
+        {
+            "id": "number",
+            "name": "project name",
+            "userId": "number",
+            "evaluations": [
+                {
+                    "id": "number",
+                    "projectId": "number",
+                    "score": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "timeStarted": "yyyy-mm-ddThh:mm:ss.tttZ",
+                    "lastUpdateTime": "yyyy-mm-ddThh:mm:ss.tttZ",
+                    "layersDone": "1 or 0"
+                }
+            ]
+        },
+        
+            ]
+        }
+```
+---
+
+**Example:**
+
+**Request Example:**
+
+```bash
+curl -X GET https://rri-backend.mosipcmuafrica.me/api/projects \
+-H "Authorization: your_token " \
+```
+
+**Response Example:**
+
+```json
+{
+    "data": [
+        {
+            "id": 6,
+            "name": "Open Data",
+            "userId": 5,
+            "evaluations": [
+                {
+                    "id": 8,
+                    "projectId": 6,
+                    "score": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "timeStarted": "2024-06-05T07:58:24.446Z",
+                    "lastUpdateTime": "2024-06-10T08:19:02.797Z",
+                    "layersDone": 0
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Open Data Project",
+            "userId": 5,
+            "evaluations": [
+                {
+                    "id": 11,
+                    "projectId": 7,
+                    "score": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "timeStarted": "2024-06-05T11:54:13.932Z",
+                    "lastUpdateTime": "2024-06-05T11:54:26.329Z",
+                    "layersDone": 1
+                },
+                {
+                    "id": 9,
+                    "projectId": 7,
+                    "score": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "timeStarted": "2024-06-05T08:04:54.412Z",
+                    "lastUpdateTime": "2024-06-05T12:11:24.774Z",
+                    "layersDone": 1
+                },
+                {
+                    "id": 10,
+                    "projectId": 7,
+                    "score": [
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    "timeStarted": "2024-06-05T11:52:21.535Z",
+                    "lastUpdateTime": "2024-06-10T08:19:02.946Z",
+                    "layersDone": 1
+                }
+            ]
+        }
+    ]
+}
+```
