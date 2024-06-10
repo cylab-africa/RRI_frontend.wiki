@@ -484,8 +484,8 @@ An endpoint to get a the projects evaluation results.
 **Request Example:**
 
 ```bash
-curl -X GET https://rri-backend.mosipcmuafrica.me/api/projects \
--H "Authorization: your_token " \
+curl -X GET https://rri-backend.mosipcmuafrica.me/api/projects 
+-H "Authorization: your_token " 
 ```
 
 **Response Example:**
