@@ -1,4 +1,4 @@
-## RRI Endpoint documentation
+## RRI API documentation
 
 ### 1. Endpoint: Get Layers
 ----
