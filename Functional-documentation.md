@@ -27,7 +27,9 @@ It is important to note that the tool is intended as a self-assessment resource 
 
 ### Use Cases
 
-#### 1. Registration
+
+#### **1. Registration**
+-------------------------------
 
 **Participating Actors**: The use case is initiated by any user browsing the website.
 
@@ -52,7 +54,8 @@ It is important to note that the tool is intended as a self-assessment resource 
 
 **Business Rules**: N/A
 
-#### 2. Start Project Evaluation
+#### **2. Start Project Evaluation**
+---------------------------------------------------------------------------------
 
 **Participating Actors**: The use case is initiated by registered users (temporary or permanent accounts).
 
@@ -78,7 +81,8 @@ It is important to note that the tool is intended as a self-assessment resource 
 - The system should not allow users to skip questions.
 - The system should allow users to select N/A if they do not want to respond to some questions.
 
-#### 3. Display Evaluation Results
+#### **3. Display Evaluation Results**
+--------------------------------------------------------
 
 **Participating Actors**: The use case is initiated by registered users (temporary or permanent accounts).
 
@@ -97,7 +101,8 @@ It is important to note that the tool is intended as a self-assessment resource 
 
 **Business Rules**: Projects are ordered descending according to the date they were initiated.
 
-#### 4. Download Evaluation Report
+#### **4. Download Evaluation Report**
+---------------------------------------------------
 
 **Participating Actors**: The use case is initiated by registered users (temporary or permanent accounts).
 
@@ -117,6 +122,7 @@ It is important to note that the tool is intended as a self-assessment resource 
 - **Alt 1 Step 2**: The system picks information from the authenticated account session.
 
 **Business Rules**: N/A
+
 
 ## User Interface (UI) Requirements
 
