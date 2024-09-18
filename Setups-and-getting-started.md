@@ -74,7 +74,7 @@ Database migration
 
 > cd RRI_backend
 
-> npm install prisma --save-dev
+> npm install prisma --save -dev
 
 > cd RRI_backend/scr/db/config
 
